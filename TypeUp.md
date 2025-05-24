@@ -5,3 +5,9 @@
 * Gvidas Maslauskas -
 * Raldas Kulys - 
 * Mantvydas Sičiovas - 
+
+## Techninė užduotis
+
+## Testavimas ir rezultatai
+
+## Naudotojo dokumentacija
