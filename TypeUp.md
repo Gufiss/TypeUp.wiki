@@ -35,3 +35,7 @@ Pasirinkus sunkumą, atsidarius naujai scenai, matomas vaizdas:
 Pagalbos meniu nurodo žaidimo taisykles:
 ![{495551A0-38A3-4745-907D-6B04EDB2E0CF}](https://github.com/user-attachments/assets/ecbf657c-f822-4434-9a74-a2be375c3277)
 
+Pabaigos ekranas, pasibaigus gyvybėms:
+![{0267CEE9-B1A0-4348-8937-54CBB24E9E1B}](https://github.com/user-attachments/assets/81889571-bfee-4c92-bde2-8c1cc6189ba0)
+
+
