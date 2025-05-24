@@ -18,3 +18,5 @@ Pagrindinis žaidimo tikslas - sukurti žaidėjui per laiką sunkėjančią apli
 ## Testavimas ir rezultatai
 
 ## Naudotojo dokumentacija
+Žaidimui atsidarius, matomas pagrindinis meniu ekranas:
+![{3E86FDB9-F73E-40AD-9691-D943EA077998}](https://github.com/user-attachments/assets/c6173ca7-7d7c-4fe3-a46f-8cece7cf1ab7)
