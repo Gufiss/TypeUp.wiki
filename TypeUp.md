@@ -1,1 +1,5 @@
-Welcome to the TypeUp wiki!
+# Komandos "Poveržlės" nariai:
+* Rapolas Urbelis
+* Gvidas Maslauskas
+* Raldas Kulys
+* Mantvydas Sičiovas
