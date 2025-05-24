@@ -20,3 +20,18 @@ Pagrindinis žaidimo tikslas - sukurti žaidėjui per laiką sunkėjančią apli
 ## Naudotojo dokumentacija
 Žaidimui atsidarius, matomas pagrindinis meniu ekranas:
 ![{3E86FDB9-F73E-40AD-9691-D943EA077998}](https://github.com/user-attachments/assets/c6173ca7-7d7c-4fe3-a46f-8cece7cf1ab7)
+
+Paspaudus "Start game" leidžiama pasirinkti sudėtingumą, jeigu jis atrakintas:
+![{E272B89B-C3C2-4E56-BBB5-6C49B18613A7}](https://github.com/user-attachments/assets/97ccca51-a1f1-44be-af5b-4f25e18a14a4)
+
+Pasirinkus sunkumą, atsidarius naujai scenai, matomas vaizdas:
+![{8E58DFA2-9D8C-4D67-93BD-B6D12D84C32A}](https://github.com/user-attachments/assets/d65c0910-e75b-4631-b9f6-f2a949743fd5)
+
+Šiame lange visada galima:
+* Sustabdyti žaidimą paspaudus "Pause" arba ESC mygtukus,
+* Matyti surinktų taškų skaičių, 
+* Išsikviesti pagalbos menių paspaudus "?" dešiniąjame ekrano kampe.
+
+Pagalbos meniu nurodo žaidimo taisykles:
+![{495551A0-38A3-4745-907D-6B04EDB2E0CF}](https://github.com/user-attachments/assets/ecbf657c-f822-4434-9a74-a2be375c3277)
+
