@@ -46,7 +46,7 @@ Pagrindinis žaidimo tikslas - sukurti žaidėjui per laiką sunkėjančią apli
 
 Žaidimo logika
 
-![image](https://github.com/user-attachments/assets/1912dcb2-74fb-47ae-9a8f-9d43075b5590)
+![image](https://github.com/user-attachments/assets/e0f77d82-c132-4f24-81e4-c6a2ad76ee05)
 
 ## Naudotojo dokumentacija
 Žaidimui atsidarius, matomas pagrindinis meniu ekranas:
