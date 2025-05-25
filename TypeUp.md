@@ -32,6 +32,12 @@ Pagrindinis žaidimo tikslas - sukurti žaidėjui per laiką sunkėjančią apli
 ![image](https://github.com/user-attachments/assets/de16b2b5-06d0-4400-83cc-17aa232d6c28)
 
 
+Žaidimo START GAME meniu
+
+![image](https://github.com/user-attachments/assets/0de05867-ecba-4291-acc8-c44f6054682f)
+
+
+
 ## Naudotojo dokumentacija
 Žaidimui atsidarius, matomas pagrindinis meniu ekranas:
 ![{3E86FDB9-F73E-40AD-9691-D943EA077998}](https://github.com/user-attachments/assets/c6173ca7-7d7c-4fe3-a46f-8cece7cf1ab7)
