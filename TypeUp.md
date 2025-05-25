@@ -36,6 +36,11 @@ Pagrindinis žaidimo tikslas - sukurti žaidėjui per laiką sunkėjančią apli
 
 ![image](https://github.com/user-attachments/assets/0de05867-ecba-4291-acc8-c44f6054682f)
 
+Žaidimo PAUSED meniu
+
+![image](https://github.com/user-attachments/assets/6d75fb32-0f19-4e0a-8a7d-f267b84baed6)
+
+
 
 
 ## Naudotojo dokumentacija
