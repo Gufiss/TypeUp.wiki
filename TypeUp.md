@@ -16,6 +16,8 @@ Pagrindinis žaidimo tikslas - sukurti žaidėjui per laiką sunkėjančią apli
 * Sukurta taškų sistema
 * t.t...
 ## Testavimas ir rezultatai
+![image](https://github.com/user-attachments/assets/ea232790-35be-48bb-b750-6c1298cf2e68)
+
 
 ## Naudotojo dokumentacija
 Žaidimui atsidarius, matomas pagrindinis meniu ekranas:
