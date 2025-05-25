@@ -2,12 +2,12 @@
 ##  Komandos "Poveržlės" nariai:
 Žaidimo autoriai Kauno technologijos universiteto, Informatikos fakulteto, IFIN-3/3 grupės studentai:
 * Rapolas Urbelis - projekto vadovas, programuotojas,
-* Gvidas Maslauskas - programuotojas, UI/UX dizaineris,
+* Gvidas Maslauskas - programuotojas, dizaineris,
 * Raldas Kulys - programuotojas, UI/UX dizaineris,
 * Mantvydas Sičiovas - 
 
 ## Techninė užduotis
-Žaidimas sukurtas naudojant "Unity", "Pixilart.com", "FlStudio" programinius įrankius. Žaidimo tikslas tobulinti pirštų miklumą ir surinkti kuo daugiau taškų, rašant žaidime pateiktus žodžius. Programa pritaikyta Windows operacinei sistemai.
+Žaidimas sukurtas naudojant "Unity", "Pixilart.com", "FlStudio" programinius įrankius, bedravimui naudojome „Discord“ platforma.. Žaidimo tikslas tobulinti pirštų miklumą ir surinkti kuo daugiau taškų, rašant žaidime pateiktus žodžius. Programa pritaikyta Windows operacinei sistemai.
 
 Pagrindinis žaidimo tikslas - sukurti žaidėjui per laiką sunkėjančią aplinką, kad tobulintų savo sugebėjimus rašyti klavietūra. Žaidimo sudarytos sąlygos:
 * Suprogramuotas žodžių sunkėjimas už kiekvieną teisingai pateiktą žodį,
