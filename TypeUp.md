@@ -2,8 +2,8 @@
 ##  Komandos "Poveržlės" nariai:
 Žaidimo autoriai Kauno technologijos universiteto, Informatikos fakulteto, IFIN-3/3 grupės studentai:
 * Rapolas Urbelis - projekto vadovas, programuotojas,
-* Gvidas Maslauskas -
-* Raldas Kulys - 
+* Gvidas Maslauskas - 
+* Raldas Kulys - programuotojas, UI/UX dizaineris,
 * Mantvydas Sičiovas - 
 
 ## Techninė užduotis
