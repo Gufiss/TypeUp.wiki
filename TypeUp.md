@@ -59,4 +59,6 @@ Pagalbos meniu nurodo žaidimo taisykles:
 Pabaigos ekranas, pasibaigus gyvybėms:
 ![{0267CEE9-B1A0-4348-8937-54CBB24E9E1B}](https://github.com/user-attachments/assets/81889571-bfee-4c92-bde2-8c1cc6189ba0)
 
+## Žaidimo taisyklės
+
 
