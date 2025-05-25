@@ -4,7 +4,7 @@
 * Rapolas Urbelis - projekto vadovas, programuotojas,
 * Gvidas Maslauskas - programuotojas, dizaineris,
 * Raldas Kulys - programuotojas, UI/UX dizaineris,
-* Mantvydas Sičiovas - 
+* Mantvydas Sičiovas - programuotojas, dizaineris.
 
 ## Techninė užduotis
 Žaidimas sukurtas naudojant "Unity", "Pixilart.com", "FlStudio" programinius įrankius, bedravimui naudojome „Discord“ platforma.. Žaidimo tikslas tobulinti pirštų miklumą ir surinkti kuo daugiau taškų, rašant žaidime pateiktus žodžius. Programa pritaikyta Windows operacinei sistemai.
