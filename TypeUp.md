@@ -38,7 +38,11 @@ Pagrindinis žaidimo tikslas - sukurti žaidėjui per laiką sunkėjančią apli
 
 Žaidimo PAUSED meniu
 
-![image](https://github.com/user-attachments/assets/e36bafee-66f7-4ce3-90ed-b1b3b05ab0d7)
+![image](https://github.com/user-attachments/assets/312a2e1d-41d5-4f85-885e-b7a6185e0b67)
+
+Žaidimo GAME OVER meniu
+
+![image](https://github.com/user-attachments/assets/b5c858c2-e8f6-443f-a099-866c7ca78249)
 
 
 
