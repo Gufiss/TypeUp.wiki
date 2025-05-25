@@ -23,6 +23,7 @@ Pagrindinis žaidimo tikslas - sukurti žaidėjui per laiką sunkėjančią apli
 
 
 Žaidimo SETTINGS puslapis
+
 ![image](https://github.com/user-attachments/assets/f1157086-3b28-4651-97de-f50fd43b8d3f)
 
 
