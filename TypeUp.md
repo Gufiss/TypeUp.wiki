@@ -17,7 +17,7 @@ Pagrindinis žaidimo tikslas - sukurti žaidėjui per laiką sunkėjančią apli
 * t.t...
 ## Testavimas ir rezultatai
 
-Žaidimo meniu puslapis
+Žaidimo MENIU puslapis
 
 ![image](https://github.com/user-attachments/assets/ea232790-35be-48bb-b750-6c1298cf2e68)
 
